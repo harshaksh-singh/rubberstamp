@@ -19,7 +19,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "openadapt-flow==3.4.0",
+    "openadapt-flow==4.0.1",
     "rs-core",
 ]
 
